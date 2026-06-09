@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <section class="board-section">
+      <div class="board-wrapper">
+        <canvas id="game-board" width="300" height="600"></canvas>
+        <div id="game-over" class="game-over hidden">
+          <p class="game-over-text">게임 오버</p>
+          <button id="restart-btn" type="button">다시 시작</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="info-section">
+      <div class="info-panel">
+        <h2 class="info-title">점수</h2>
+        <p class="info-value" id="score">0</p>
+      </div>
+
+      <div class="info-panel">
+        <h2 class="info-title">레벨</h2>
+        <p class="info-value" id="level">1</p>
+      </div>
+
+      <div class="info-panel">
+        <h2 class="info-title">다음</h2>
+        <div class="next-wrapper">
+          <canvas id="next-board" width="80" height="80"></canvas>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
